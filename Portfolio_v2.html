@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philippe LEJEUNE — Portfolio Technique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Configuration de la charte graphique personnalisée de Phil
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: {
+                            950: '#0b1329',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-slate-900 relative overflow-x-hidden">
+    
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] bg-gradient-to-b from-emerald-500/10 via-transparent to-transparent blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-6 py-12 relative z-10">
+        
+        <header class="mb-16 border-b border-slate-800 pb-12">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-6">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
+                        Philippe LEJEUNE
+                    </h1>
+                    <p class="text-xl md:text-2xl font-medium text-emerald-400 mt-2">
+                        Développeur Frontend Senior & Concepteur de Solutions Hybrides
+                    </p>
+                </div>
+                
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm font-semibold w-fit h-fit animate-pulse">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    Disponible Juillet 2026
+                </div>
+            </div>
+
+            <p class="text-lg text-slate-400 max-w-3xl leading-relaxed">
+                J’associe la rigueur du développement moderne (<span class="text-white font-medium">React 18, TypeScript, PWA</span>) à l'agilité de l'écosystème No-Code et des technologies de l'IA Générative. Mon objectif : concevoir et déployer des applications métiers légères et des pipelines d'automatisation industriels avec un coût d'infrastructure proche de zéro.
+            </p>
+        </header>
+
+        <section class="mb-16 bg-slate-800/40 border border-slate-800 rounded-2xl p-6 md:p-8 backdrop-blur-sm">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-500"></span>
+                Conditions Opérationnelles & Mobilité
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-slate-500 block mb-1">Disponibilité :</span>
+                        <p class="text-slate-200 font-medium">
+                            <span class="text-amber-400 font-semibold">Juillet 2026</span> (En cours de spécialisation avancée "Concepteur d'Applications & Intégrateur d'IA" — Clôture du cursus en Juin 2026).
+                        </p>
+                    </div>
+                    <div>
+                        <span class="text-slate-500 block mb-1">Formats de contrat :</span>
+                        <p class="text-slate-200 font-medium">Salariat, CDD de fin de carrière, Missions de transition longues (Portage).</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-slate-500 block mb-1">Rythme de travail :</span>
+                        <p class="text-slate-200 font-medium">Temps Plein (Build intensif) ou Temps Partiel (Accompagnement, Expertise & Transmission).</p>
+                    </div>
+                    <div>
+                        <span class="text-slate-500 block mb-1">Flexibilité Géographique :</span>
+                        <p class="text-slate-200 font-medium">
+                            💻 <span class="text-white font-semibold">100% Télétravail / Remote</span> (Collaboration asynchrone maîtrisée)<br>
+                            🚗 <span class="text-white font-semibold">Hybride (Zone MMS+M)</span> : Présentiel ciblé exclusivement dans le périmètre <span class="text-emerald-400 font-bold">Melun / Puiseaux / Montargis / Montereau</span>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <h2 class="text-2xl font-bold tracking-tight mb-8 flex items-center gap-3">
+                <span class="text-emerald-400 font-mono">//</span> Matrice des Compétences
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-slate-800/20 border border-slate-800 p-6 rounded-xl hover:border-slate-700 transition-colors duration-200">
+                    <div class="text-emerald-400 text-xl mb-4">🧱</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">Frontend Moderne & PWA</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Interfaces légères, centrées sur l'expérience utilisateur mobile, résilientes et optimisées pour le stockage hors-ligne.</p>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300 font-mono">
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">React 18</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">TypeScript</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Tailwind CSS</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">PWA API</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/20 border border-slate-800 p-6 rounded-xl hover:border-slate-700 transition-colors duration-200">
+                    <div class="text-amber-400 text-xl mb-4">🧠</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">Pipelines d'IA Industriels</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Détournement d'IA génératives pour l'analyse de données de masse, le scoring sémantique et l'extraction de schémas stricts.</p>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300 font-mono">
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Gemini API</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Prompt Eng.</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">JSON Parsing</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/20 border border-slate-800 p-6 rounded-xl hover:border-slate-700 transition-colors duration-200">
+                    <div class="text-purple-400 text-xl mb-4">⚡</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">Orchestration & Data</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">Création de flux cloud-to-cloud asynchrones automatisés, sécurisés par des trappes logiques anti-dérive budgétaire.</p>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300 font-mono">
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Make</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Webhooks</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">Apps Script</span>
+                        <span class="px-2 py-0.5 bg-slate-800 rounded border border-slate-700/50">SQLite</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <h2 class="text-2xl font-bold tracking-tight mb-10 flex items-center gap-3">
+                <span class="text-emerald-400 font-mono">//</span> Études de Cas & Ingénierie
+            </h2>
+
+            <div class="space-y-12">
+                
+                <article class="group relative border border-slate-800 bg-slate-900/50 rounded-2xl p-6 md:p-8 hover:border-emerald-500/30 transition-all duration-300">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                        <div>
+                            <span class="text-xs font-mono text-slate-500 tracking-widest block mb-1">PROJET 1 • v2.8.56</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors duration-200">
+                                BANDHUB — Système Logistique Collaboratif Mobile-First
+                              </h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 text-xs font-semibold bg-slate-800 border border-slate-700 rounded-md text-slate-300">Architecture Hybride</span>
+                            <span class="px-2.5 py-1 text-xs font-semibold bg-emerald-500/10 border border-emerald-500/20 rounded-md text-emerald-400">Infrastructure 0€</span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-400 text-sm md:text-base mb-6 leading-relaxed">
+                        <strong class="text-slate-300">Le Défi :</strong> Permettre à un collectif d'utilisateurs d'orchestrer plannings, répertoires et votes en temps réel sur smartphone. Choix d'utiliser Google Sheets comme base de données (infrastructure gratuite), imposant de contourner les limites de latence cloud pour offrir une expérience fluide.
+                    </p>
+
+                    <div class="border-t border-slate-800/60 pt-4">
+                        <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Solutions d'Ingénierie Validées :</h4>
+                        <ul class="space-y-3 text-sm text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Algorithme Smart-TTL (8 min) :</strong> Implémentation d'un buffer synchrone local (<code class="text-slate-300 font-mono text-xs">localStorage</code>). L'interface affiche instantanément les actions utilisateur et gèle la donnée localement pendant 8 minutes, le temps nécessaire aux webhooks asynchrones de propager la mise à jour cloud sans effet de "ghosting".</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Résilience PWA :</strong> Ré-inlining complet du fichier manifeste de l'application en <strong class="text-slate-300">Data URI (Base64)</strong> directement dans le code pour éradiquer définitivement les échecs d'installation mobile liés aux redirections HTTP 302.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Sticky Column Persistence :</strong> Sauvegarde locale du focus utilisateur lors des rafraîchissements automatisés cycliques du flux (toutes les 30s), éliminant les sauts d'écrans perturbants lors des saisies répétitives.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="group relative border border-slate-800 bg-slate-900/50 rounded-2xl p-6 md:p-8 hover:border-amber-500/30 transition-all duration-300">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+                        <div>
+                            <span class="text-xs font-mono text-slate-500 tracking-widest block mb-1">PROJET 2 • v1.0.0</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-white group-hover:text-amber-400 transition-colors duration-200">
+                                PILOT-JOBS — Pipeline IA de Qualification Industrielle
+                              </h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 text-xs font-semibold bg-slate-800 border border-slate-700 rounded-md text-slate-300">Traitement Asynchrone</span>
+                            <span class="px-2.5 py-1 text-xs font-semibold bg-amber-500/10 border border-amber-500/20 rounded-md text-amber-400">Scoring LLM Structuré</span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-400 text-sm md:text-base mb-6 leading-relaxed">
+                        <strong class="text-slate-300">Le Défi :</strong> Automatiser l'intégralité d'une chaîne de veille, de tri sémantique et de qualification de données textuelles de masse, en transformant des flux désordonnés d'e-mails en un pupitre décisionnel propre et actionnable en moins de 5 minutes.
+                    </p>
+
+                    <div class="border-t border-slate-800/60 pt-4">
+                        <h4 class="text-xs font-bold uppercase text-slate-400 tracking-wider mb-3">Solutions d'Ingénierie Validées :</h4>
+                        <ul class="space-y-3 text-sm text-slate-400">
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Géo-Fencing Algorithmique (Périmètre MMS+M) :</strong> Modélisation sémantique et mathématique dans le prompt du LLM d'un losange d'exclusion basé sur 4 points pivots stricts (<em class="text-slate-300 not-italic">Melun / Puiseaux / Montargis / Montereau</em>). L'IA évalue les critères géographiques de l'offre : si le poste requiert du présentiel hors-zone, le score est bridé et l'opportunité écartée. Le Full Remote mondial reste ouvert à 100%.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Filtrage Fin Anti-Faux Positifs :</strong> Programmation d'instructions d'exclusions strictes basées sur les frameworks pour différencier l'automatisation légère en Python des infrastructures lourdes de type Data Science (rejet immédiat de *PyTorch, TensorFlow, MLflow, Kubernetes*).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-400 font-mono mt-0.5">▹</span>
+                                <span><strong class="text-slate-200">Structure JSON & Sécurité Budgétaire :</strong> Encapsulation stricte des données extraites dans un schéma JSON natif pour garantir un alignement à 100% des URLs et entreprises. Le flux intègre un filtre de sécurité qui coupe instantanément le scénario Make si le statut retourne <code class="text-xs text-slate-300 bg-slate-800 px-1 py-0.5 rounded">non_pertinent</code>, préservant ainsi le budget d'API.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <h2 class="text-2xl font-bold tracking-tight mb-8 flex items-center gap-3">
+                <span class="text-emerald-400 font-mono">//</span> Racines Tech &amp; Maturité Industrielle
+            </h2>
+            
+            <div class="border border-slate-800 bg-slate-950/40 rounded-2xl p-6 md:p-8">
+                <div class="flex flex-col md:flex-row gap-8 justify-between items-start">
+                    <div class="max-w-2xl">
+                        <h3 class="text-lg font-bold text-white mb-2">Une culture industrielle de la rigueur et des systèmes critiques</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            Mon expertise actuelle en ingénierie logicielle et automatisation IA s'appuie sur une solide carrière passée dans la gestion de procédés industriels complexes et l'informatique industrielle (Régulation PID/RST, instrumentation, revamping). Cette maturité métier me confère une vision systémique unique pour modéliser vos flux d'entreprise sans aucune friction d'onboarding.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-400">
+                            <div class="flex gap-2">
+                                <span class="text-emerald-400 font-bold">✓</span>
+                                <span><strong class="text-slate-200">Logique de régulation pure :</strong> Maîtrise historique des boucles de rétroaction (PID/RST), transposée aujourd'hui dans la gestion d'états asynchrones et de cache applicatif (ex: Smart-TTL).</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <span class="text-emerald-400 font-bold">✓</span>
+                                <span><strong class="text-slate-200">Gestion de projets &amp; QSE :</strong> Expérience éprouvée dans le pilotage budgétaire, la création d'ateliers ex-nihilo et le respect de normes strictes (Zéro-Bug Policy).</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-slate-800/60 flex items-center gap-3 text-xs text-slate-500">
+                            <span class="px-2 py-0.5 bg-slate-900 border border-slate-800 rounded text-amber-500/80 font-mono">Heritage Node</span>
+                            <p>Initialisation technique historique : Développement en <strong class="text-slate-400">Assembleur (Microprocesseur 8088)</strong> et 11 mois de build de bases de données relationnelles sous <strong class="text-slate-400">dBase III+</strong>.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/40 border border-slate-700/50 p-4 rounded-xl text-center w-full md:w-auto md:min-w-[180px] shrink-0">
+                        <span class="text-3xl font-extrabold text-white block font-mono">30+</span>
+                        <span class="text-xs uppercase tracking-widest text-emerald-400 font-bold block mt-1">Ans d'Ingénierie</span>
+                        <div class="w-full h-[1px] bg-slate-800 my-3"></div>
+                        <span class="text-[10px] text-slate-400 block font-medium">Flux • Process • Résilience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="mt-20 border-t border-slate-800 pt-12 text-center">
+            <div class="max-w-xl mx-auto">
+                <h3 class="text-xl font-bold text-white mb-3">
+                    Vous cherchez un profil technique mature et autonome ?
+                </h3>
+                <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+                    Un profil capable de concevoir et délivrer des outils internes performants sans nécessiter de supervision ou de lourde phase d'onboarding. Discutons de vos besoins métiers.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm font-semibold">
+                    <a href="mailto:ton-email@exemple.com" class="w-full sm:w-auto px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 rounded-xl shadow-lg shadow-emerald-500/10 transition-colors duration-150 flex items-center justify-center gap-2">
+                        ✉️ Envoyer un E-mail Direct
+                    </a>
+                    <a href="https://linkedin.com/in/ton-profil" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-xl border border-slate-700 transition-colors duration-150 flex items-center justify-center gap-2">
+                        💼 Me contacter sur LinkedIn
+                    </a>
+                    <a href="#" class="w-full sm:w-auto px-6 py-3 bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-slate-200 rounded-xl border border-slate-800 hover:border-slate-700 transition-colors duration-150 flex items-center justify-center gap-2">
+                        📥 Télécharger mon CV (PDF)
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-xs text-slate-600 mt-16 font-mono">
+                Philippe Lejeune — Prototype Portfolio Local v1.1.1 — Propulsé par Tailwind CDN
+            </p>
+        </footer>
+
+    </div>
+</body>
+</html>
